@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@100;400;700&display=swap');
+
+body {
+    font-family: 'Raleway', sans-serif;
+    /* Fondo con un degradado suave para que resalte el efecto cristal */
+    background: linear-gradient(135deg, #cfd9df 0%, #e2ebf0 100%);
+    color: #444;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 450px; /* Un pelín más ancho para que los 7 días respiren */
+}
+
+.title {
+    font-weight: 700;
+    font-size: 40px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.form-rounded {
+    border-radius: 2em;
+    border: none;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(5px);
+}
+
+/* Efecto Glassmorphism en las tarjetas */
+.back-card {
+    border-radius: 40px !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    background: rgba(255, 255, 255, 0.4) !important;
+    backdrop-filter: blur(15px); /* El desenfoque pro */
+    transition: background 0.5s ease; /* Para que el cambio de color sea suave */
+}
+
+.city-name {
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+.city-name p {
+    font-size: 16pt;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+
+.city-name span {
+    font-weight: 400;
+    font-size: 36pt;
+    font-family: 'Times New Roman', Times, serif;
+    position: relative;
+    top: -10px; /* Ajustado para que no flote tan lejos */
+}
+
+.temp span {
+    font-weight: 100;
+    font-size: 5.5em;
+    letter-spacing: -5px;
+    white-space: nowrap;
+}
+
+.card-mid {
+    line-height: 1;
+    margin-top: 20px;
+}
+
+.condition {
+    line-height: 1.2em;
+    font-weight: 700;
+    font-size: 1.1em;
+    text-transform: capitalize;
+}
+
+.high::before, .low::before {
+    content: '';
+    width: 10px;
+    height: 15px;
+    display: inline-block;
+    position: relative;
+    top: 3px;
+    margin-right: 5px;
+}
+
+.high::before { background: url('img/up.svg') no-repeat; }
+.low::before { background: url('img/down.svg') no-repeat; }
+
+.icon-container {
+    border-radius: 100%;
+    width: 90px;
+    height: 90px;
+    background: rgba(32, 32, 32, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -20px;
+}
+
+.card-bottom {
+    line-height: 0.8;
+}
+
+.card-bottom span {
+    font-size: 13px;
+    font-weight: 400;
+    color: #666;
+}
+
+.card-bottom p {
+    font-size: 45px;
+    font-weight: 100;
+    letter-spacing: -2px;
+    margin-bottom: 10px;
+}
+
+/* --- Estilos para el Pronóstico de 7 días --- */
+
+#forecast .col-6, #forecast .col-md-2 {
+    transition: transform 0.3s ease;
+}
+
+#forecast .col-6:hover {
+    transform: translateY(-5px); /* Animación al pasar el mouse */
+}
+
+#forecast p {
+    margin-bottom: 0;
+}
+
+#forecast img {
+    filter: drop-shadow(0px 4px 4px rgba(0,0,0,0.1));
+}
+
+.fw-bold {
+    color: #333;
+}
+
+.text-muted {
+    color: #777 !important;
+}
